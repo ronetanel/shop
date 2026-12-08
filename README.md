@@ -2,7 +2,7 @@
 
 A small Python frontend and backend, containerised with Docker, deployed to Kubernetes three ways (plain manifests, a Helm chart, and GitOps with Argo CD), plus a record of the failures I caused on purpose and how I diagnosed them.
 
-I built this to learn cloud-native DevOps hands-on, coming from 2.5 years of CI/CD work in Azure DevOps. Everything here was run and tested on a local [kind](https://kind.sigs.k8s.io/) cluster.
+I built this to learn cloud-native DevOps hands-on, coming from 3 years of CI/CD work in Azure DevOps. Everything here was run and tested on a local [kind](https://kind.sigs.k8s.io/) cluster.
 
 ## Architecture
 
